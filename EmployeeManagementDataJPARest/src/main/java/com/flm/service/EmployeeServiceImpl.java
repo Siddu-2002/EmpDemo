@@ -17,6 +17,7 @@ public class EmployeeServiceImpl implements EmployeeService {
 
 	@Override
 	public String addEmployee(Employee employee) {
+		System.out.println("Checking");
 		repo.save(employee);
 		return "Employee Saved !!!";
 	}
